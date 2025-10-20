@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    /* Theme tokens expressed as RGB channels for Tailwind's <alpha-value> utility */
+    --background: 17 24 39; /* slate-900 */
+    --foreground: 243 244 246; /* gray-100 */
+
+    --primary: 190 166 94; /* wuxia gold */
+    --primary-foreground: 31 41 55; /* slate-800 */
+
+    --muted: 55 65 81; /* gray-700 */
+    --muted-foreground: 209 213 219; /* gray-300 */
+
+    --card: 31 41 55; /* slate-800 */
+    --card-foreground: 243 244 246; /* gray-100 */
+
+    --border: 75 85 99; /* gray-600 */
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+}
+
+/* Components */
+@layer components {
+  .container-mobile {
+    @apply mx-auto w-full max-w-[480px];
+  }
+
+  .panel {
+    @apply rounded-lg border border-border bg-card/60 backdrop-blur; 
+  }
+
+  .tab-active {
+    @apply text-primary;
+  }
+}

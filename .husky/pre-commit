@@ -1,0 +1,6 @@
+#!/usr/bin/env sh
+# Husky pre-commit hook: run lint and format checks
+
+npm run -s lint || exit 1
+npm run -s format:check || exit 1
+npm run -s typecheck || exit 1
